@@ -1,0 +1,25 @@
+{
+    "sidebar": {
+        "completed": "Completed",
+        "groups": "Groups",
+        "groupNamePlaceholder": "Group name...",
+        "cannotDelete": "Cannot Delete",
+        "cannotDeleteMessage": "Cannot delete this group: there are {{count}} incomplete tasks"
+    },
+    "todoList": {
+        "tasks": "Tasks",
+        "newTask": "New Task",
+        "noTasks": "No tasks yet. Press Space to create one.",
+        "noCompletedTasks": "No completed tasks yet."
+    },
+    "todoItem": {
+        "newTodo": "New To-Do"
+    },
+    "app": {
+        "selectGroup": "Select a group to begin"
+    },
+    "dialog": {
+        "deleteGroup": "Delete this group and all its completed tasks?",
+        "appTitle": "Todos"
+    }
+}

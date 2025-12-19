@@ -1,0 +1,147 @@
+/* Basic Tiptap Editor Styles */
+.ProseMirror p.is-editor-empty:first-child::before {
+    color: #adb5bd;
+    content: attr(data-placeholder);
+    float: left;
+    height: 0;
+    pointer-events: none;
+}
+
+.ProseMirror {
+    outline: none !important;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+.ProseMirror ul[data-type="taskList"] {
+    list-style: none;
+    padding: 0;
+}
+
+.ProseMirror li[data-type="taskItem"] {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 0.2rem;
+}
+
+.ProseMirror li[data-type="taskItem"] label {
+    margin-right: 0.5rem;
+    user-select: none;
+    margin-top: 0.2rem;
+}
+
+.ProseMirror li[data-type="taskItem"] div {
+    flex: 1;
+}
+
+/* Checkbox styling within editor */
+.ProseMirror input[type="checkbox"] {
+    cursor: pointer;
+    accent-color: #3b82f6;
+}
+
+/* Explicit fallback styles for Editor content */
+.ProseMirror ol {
+    list-style-type: decimal;
+    padding-left: 1.5em;
+    margin: 0.5em 0;
+}
+
+.ProseMirror ul {
+    list-style-type: disc;
+    padding-left: 1.5em;
+    margin: 0.5em 0;
+}
+
+.ProseMirror h1 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 0.67em 0;
+}
+
+.ProseMirror h2 {
+    font-size: 1.25em;
+    font-weight: bold;
+    margin: 0.5em 0;
+}
+
+.ProseMirror h3 {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin: 0.5em 0;
+}
+
+.ProseMirror blockquote {
+    border-left: 4px solid #e5e7eb;
+    padding-left: 1em;
+    margin-left: 0;
+    font-style: italic;
+}
+
+.ProseMirror img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin: 0.5rem 0;
+    display: block;
+    /* Ensure it takes space */
+}
+
+.ProseMirror img.ProseMirror-selectednode {
+    outline: 2px solid #3b82f6;
+}
+
+/* Preview mode styling for TodoItem */
+.rich-text-preview {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.4;
+    font-size: 13px; /* Ensure font size matches editor */
+}
+
+.rich-text-preview p {
+    display: inline;
+    margin: 0;
+}
+
+/* Add a space after paragraphs so they don't run together when inline */
+.rich-text-preview p::after {
+    content: " ";
+}
+
+.rich-text-preview img {
+    display: inline-block;
+    height: 1.5rem; /* Large enough to be seen, small enough to fit inline */
+    width: auto;
+    vertical-align: middle;
+    border-radius: 4px;
+    margin: 0 4px; /* Give it some breathing room */
+    object-fit: contain;
+    background-color: #f3f4f6; /* Placeholder color while loading */
+    border: 1px solid #e5e7eb;
+}
+
+/* Ensure lists in preview flow like text */
+.rich-text-preview ul, 
+.rich-text-preview ol {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.rich-text-preview li {
+    display: inline;
+    margin: 0;
+}
+
+.rich-text-preview li::after {
+    content: " • ";
+    color: #9ca3af;
+}
+
+/* Clean up last bullet/space if possible, though CSS only is hard. 
+   Focus on getting images visible first. */

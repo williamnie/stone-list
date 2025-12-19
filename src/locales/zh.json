@@ -1,0 +1,25 @@
+{
+    "sidebar": {
+        "completed": "已完成",
+        "groups": "分组",
+        "groupNamePlaceholder": "分组名称...",
+        "cannotDelete": "无法删除",
+        "cannotDeleteMessage": "无法删除此分组：还有 {{count}} 个未完成的待办"
+    },
+    "todoList": {
+        "tasks": "待办",
+        "newTask": "新建待办",
+        "noTasks": "暂无待办，按空格键创建",
+        "noCompletedTasks": "暂无已完成的待办"
+    },
+    "todoItem": {
+        "newTodo": "新待办"
+    },
+    "app": {
+        "selectGroup": "选择分组开始"
+    },
+    "dialog": {
+        "deleteGroup": "删除此分组及其所有已完成的待办？",
+        "appTitle": "待办"
+    }
+}
