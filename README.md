@@ -1,7 +1,7 @@
 # Stone List / 石头待办
 
 <p align="center">
-  <img src="./public/tauri.svg" width="128" height="128" />
+  <img src="./public/app-icon.png" width="128" height="128" />
 </p>
 
 ![Stone List Preview](./image.png)
@@ -19,6 +19,8 @@
 - **Drag & Drop**: Intuitive drag-and-drop interface for organizing tasks (roadmap).
 - **Internationalization**: Full support for English and Chinese (Interchangeable language interface).
 - **Native Performance**: Light and fast, powered by Rust and Tauri.
+
+> **Note**: This project was developed with the assistance of **Gemini 3** and **Claude Opus 4.5**.
 
 ## 🛠 Tech Stack
 
@@ -75,6 +77,8 @@
 - **拖拽排序**: 直观的拖拽交互（规划中）。
 - **多语言支持**: 完美支持中文和英文界面切换。
 - **原生性能**: 基于 Rust 和 Tauri，轻量且极速。
+
+> **说明**: 本项目在开发过程中得到了 **Gemini 3** 和 **Claude Opus 4.5** 的辅助。
 
 ## 🛠 技术栈
 
